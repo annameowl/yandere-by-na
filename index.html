@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Yandere Novel Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- AUDIO EFFECT -->
+    <audio id="heartbeat" loop>
+        <source src="https://www.soundjay.com/human/heartbeat-01a.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="whisper">
+        <source src="https://www.soundjay.com/human/whisper-01.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- SCREEN 1 - START -->
+    <div id="startScreen" class="screen active">
+        <div class="overlay">
+            <h1>WHEN YOU WITH THE OBSESSION</h1>
+            <p>Click to Play</p>
+            <button onclick="goToLoading()">START</button>
+        </div>
+    </div>
+
+    <!-- SCREEN 2 - LOADING -->
+    <div id="loadingScreen" class="screen">
+        <h2>Anna Developer</h2>
+        <div class="loading-bar">
+            <div id="progress"></div>
+        </div>
+        <p id="percent">0%</p>
+    </div>
+
+    <!-- SCREEN 3 - INPUT NAME -->
+    <div id="nameScreen" class="screen">
+        <h2>Masukkan Nama Kamu</h2>
+        <input type="text" id="username" placeholder="...">
+        <button onclick="startStory()">Mulai</button>
+    </div>
+
+    <!-- SCREEN 4 - STORY -->
+    <div id="storyScreen" class="screen">
+        <div class="story-box">
+            <p id="storyText"></p>
+            <div id="choices"></div>
+        </div>
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>

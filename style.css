@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.screen {
+    display: none;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.active {
+    display: flex;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    background: crimson;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: darkred;
+}
+
+.loading-bar {
+    width: 300px;
+    height: 20px;
+    border: 2px solid white;
+    margin: 20px auto;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: crimson;
+}
+
+.story-box {
+    background: rgba(0,0,0,0.7);
+    padding: 30px;
+    width: 70%;
+    border-radius: 10px;
+}
+
+/* ===== ATMOSPHERE EFFECT ===== */
+
+body.obsessed {
+    background: radial-gradient(circle, #200000, black);
+    transition: 1s;
+}
+
+body.danger {
+    animation: flicker 0.2s infinite;
+}
+
+@keyframes flicker {
+    0% { opacity: 1; }
+    50% { opacity: 0.85; }
+    100% { opacity: 1; }
+}
+
+.glitch {
+    position: relative;
+    color: red;
+    animation: glitch 0.3s infinite;
+}
+
+@keyframes glitch {
+    0% { text-shadow: 2px 2px red; }
+    50% { text-shadow: -2px -2px crimson; }
+    100% { text-shadow: 2px -2px darkred; }
+}
+
+.eye-bg {
+    background-image: url("https://i.imgur.com/8QfQX7R.png");
+    background-size: cover;
+    background-position: center;
+}
